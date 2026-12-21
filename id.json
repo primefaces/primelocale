@@ -182,7 +182,7 @@
       "selectRow": "Baris Dipilih",
       "showFilterMenu": "Tampilkan Menu Filter",
       "slide": "Slide",
-      "slideNumber": "{nomorSlide}",
+      "slideNumber": "{slideNumber}",
       "star": "bintang 1",
       "stars": "{star} bintang",
       "trueLabel": "Betul",
