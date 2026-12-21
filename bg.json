@@ -165,7 +165,7 @@
       "nextPageLabel": "Следваща страница",
       "nullLabel": "Не е избрано",
       "otpLabel": "Моля, въведете еднократна парола {0}",
-      "pageLabel": "Страница {страница}",
+      "pageLabel": "Страница {page}",
       "passwordHide": "Скриване на паролата",
       "passwordShow": "Покажи парола",
       "previous": "Предишен",

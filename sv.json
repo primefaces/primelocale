@@ -184,7 +184,7 @@
       "slide": "Glida",
       "slideNumber": "{slideNumber}",
       "star": "1 stjärna",
-      "stars": "{stjärna} stjärnor",
+      "stars": "{star} stjärnor",
       "trueLabel": "Sant",
       "unselectAll": "Alla objekt avmarkerade",
       "unselectLabel": "Avmarkera",
