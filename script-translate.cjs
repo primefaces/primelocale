@@ -110,8 +110,10 @@ function copyMissingKeys(sourceData, destinationData, targetLanguage) {
         if (!(key in destinationData)) {
             const englishText = sourceData[key];
 
-            // Special handling for certain keys
-            if (key === "am" || key === "pm" || key === "fileSizeTypes") {
+            if (englishText !== null && typeof englishText === 'object' && key !== "fileSizeTypes") {
+                destinationData[key] = Array.isArray(englishText) ? [] : {};
+                copyMissingKeys(englishText, destinationData[key], targetLanguage);
+            } else if (typeof englishText !== 'string' || key === "am" || key === "pm") {
                 destinationData[key] = englishText;
                 console.log(`Added key '${key}' with value '${englishText}'`);
             } else {
