@@ -197,7 +197,7 @@ To add a new value to the translation files, follow these steps:
 
 2. **Obtain Google Translate API Key**: You'll need a Google Translate API key to run the translation script. If you don't have one, follow Google's instructions to obtain an API key.
 
-3. **Update `script-translate.js`**: Once you have the API key, update the `script-translate.js` file. Locate the following line and replace `'REPLACEME'` with your actual API key:
+3. **Update `script-translate.cjs`**: Once you have the API key, update the `script-translate.cjs` file. Locate the following line and replace `'REPLACEME'` with your actual API key:
 
    ```js
    const apiKey = 'REPLACEME'; // Replace with your API key
@@ -208,7 +208,7 @@ To add a new value to the translation files, follow these steps:
 4. **Run the Translation Script**: After adding your new key to `en.json` and updating the API key, run the translation script:
 
    ```bash
-   node script-translate.js
+   node script-translate.cjs
    ```
 
    This script will:
