@@ -55,6 +55,7 @@ try {
 
 } catch (err) {
   console.error("Error generating script file", err);
+  process.exitCode = 1;
 }
 
 /**
@@ -329,7 +330,7 @@ async function readAllJsonFiles() {
     const languageCode = basename.replace(/-/g, '_');
 
     // Read the content of the JSON file 
-    const jsonContent = await fs.readFile(jsonFile, "utf-8");
+    const jsonContent = await fs.readFile(path.join(jsonDir, jsonFile), "utf-8");
 
     // and parse as JSON
     /** @type {JSON} */
