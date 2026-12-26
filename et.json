@@ -64,7 +64,7 @@
       "YB"
     ],
     "filter": "Filtreeri",
-    "firstDayOfWeek": 0,
+    "firstDayOfWeek": 1,
     "gt": "Suurem kui",
     "gte": "Suurem või võrdne",
     "lt": "Väiksem kui",
