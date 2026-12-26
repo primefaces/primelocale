@@ -15,7 +15,7 @@
     "custom": "กำหนดเอง",
     "dateAfter": "วันที่เป็นวันหลังจาก",
     "dateBefore": "วันที่เป็นวันก่อนหน้า",
-    "dateFormat": "mm/dd/yy",
+    "dateFormat": "dd/mm/yy",
     "dateIs": "วันที่คือ",
     "dateIsNot": "วันที่ไม่ใช่",
     "dayNames": [

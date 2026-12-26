@@ -15,7 +15,7 @@
     "custom": "নিজের মতো সাজানো",
     "dateAfter": "পরের তারিখ",
     "dateBefore": "পূর্বের তারিখ",
-    "dateFormat": "মাস/দিন/বছর",
+    "dateFormat": "dd/mm/yy",
     "dateIs": "তারিখ হল",
     "dateIsNot": "তারিখ নয়",
     "dayNames": [
