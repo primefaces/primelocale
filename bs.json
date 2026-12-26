@@ -64,7 +64,7 @@
       "YB"
     ],
     "filter": "Filter",
-    "firstDayOfWeek": 0,
+    "firstDayOfWeek": 1,
     "gt": "Veći nego",
     "gte": "Veći nego ili jednak",
     "lt": "Manji nego",

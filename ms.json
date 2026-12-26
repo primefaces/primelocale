@@ -64,7 +64,7 @@
       "YB"
     ],
     "filter": "Tapis",
-    "firstDayOfWeek": 0,
+    "firstDayOfWeek": 1,
     "gt": "Lebih daripada",
     "gte": "Lebih daripada atau sama dengan",
     "lt": "Kurang daripada",

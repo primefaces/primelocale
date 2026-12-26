@@ -64,7 +64,7 @@
       "YB"
     ],
     "filter": "Filtrer",
-    "firstDayOfWeek": 0,
+    "firstDayOfWeek": 1,
     "gt": "Større end",
     "gte": "Større end eller lig med",
     "lt": "Mindre end",
