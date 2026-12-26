@@ -15,7 +15,7 @@
     "custom": "စိတ်ကြိုက်",
     "dateAfter": "ရက်စွဲထက်နောက်ကျ",
     "dateBefore": "ရက်စွဲထက်စောသည်",
-    "dateFormat": "လ/ရက်/နှစ်",
+    "dateFormat": "dd/mm/yy",
     "dateIs": "ရက်စွဲမှာ",
     "dateIsNot": "ရက်စွဲမဟုတ်ပါ",
     "dayNames": [

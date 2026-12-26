@@ -15,7 +15,7 @@
     "custom": "कस्टम",
     "dateAfter": "दिनांक के बाद है",
     "dateBefore": "दिनांक से पहले है",
-    "dateFormat": "mm/dd/yy",
+    "dateFormat": "dd/mm/yy",
     "dateIs": "दिनांक है",
     "dateIsNot": "दिनांक नहीं है",
     "dayNames": [
